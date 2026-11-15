@@ -106,3 +106,6 @@ Este responsabilitatea noastră, a tuturor. Cartoful fierbinte nu se aruncă, se
 \
 \
 SPP - Salvăm Planeta Pământ
+\
+\
+Dragă Soare, dragă Lună, mulțumesc că stați pe cer.
