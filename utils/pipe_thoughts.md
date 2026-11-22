@@ -109,3 +109,6 @@ SPP - Salvăm Planeta Pământ
 \
 \
 Dragă Soare, dragă Lună, mulțumesc că stați pe cer.
+\
+\
+Problema cu Matrix s-a rezolvat. Urmează problema cu realitatea, după care, rămâne reala realitate.
