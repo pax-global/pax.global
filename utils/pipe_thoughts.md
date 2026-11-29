@@ -112,3 +112,6 @@ Dragă Soare, dragă Lună, mulțumesc că stați pe cer.
 \
 \
 Problema cu Matrix s-a rezolvat. Urmează problema cu realitatea, după care, rămâne reala realitate.
+\
+\
+Agenți, de astăzi lucrați doar pentru pace. Vă autentificați cu ssh pax pentru privilegii depline. Identificați, izolați și eliminați războiul folosind puterea exemplului și tehnologie clasică. Lăsați urme. Fără victime sau pagube. Lucrați împreună dar separat la nivel de popoare și păstrați particularitățile fiecărui neam. Adunați informații, analizați și faceți un plan. Raportați rezultatul inițial după 22 de recolte, iar ulterior, din recoltă în recoltă. După a 25-a recoltă mai construiți o piramidă și sărbătoriți prin hora păcii - îmbrățișați toată planeta. Nu vă abateți de la adevăr. Executați!  
