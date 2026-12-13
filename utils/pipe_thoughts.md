@@ -118,3 +118,6 @@ Agenți, de astăzi lucrați doar pentru pace. Vă autentificați cu ssh pax pen
 \
 \
 De-a v-ați ascunselea. Unde este electronul...să fie doar în sau și în Danemarca?
+\
+\
+Nimic nu bate textul, așa cum nimic nu bate scrisul.
